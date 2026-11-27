@@ -65,3 +65,9 @@ while not game_over:
 
     if not game_over:
         draw_screen()
+        time.sleep(0.14)
+
+sense.clear(WHITE)
+time.sleep(0.3)
+sense.show_message(f"Score: {score}", scroll_speed=0.06, text_colour=RED)
+sense.clear()
