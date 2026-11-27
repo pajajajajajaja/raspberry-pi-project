@@ -31,8 +31,8 @@ sense.stick.direction_middle = flap
 def draw_screen():
     sense.clear()
     for y in range(8):
-        if y< gap_y or y >gay_y + 1:
-            sense.get_pixel(pipe_x,y,BLUE)
+        if y < gap_y or y > gap_y + 1:
+            sense.set_pixel(pipe_x, y, BLUE)
 
     display_y = max(0, min(7, int(round(bird_y))))
     sense.set_pixel(bird_x, display_y, RED)
