@@ -62,6 +62,6 @@ while not game_over:
         time.sleep(0.09)
 
 sense.clear(WHITE)
-ime.sleep(0.3)
+time.sleep(0.3)
 sense.show_message(f"Score: {score}", scroll_speed=0.05, text_colour=RED)
 sense.clear()
